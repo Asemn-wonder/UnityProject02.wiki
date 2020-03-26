@@ -7,4 +7,4 @@
 
 ### 課題①
 * 以下の要件を満たすゲームを作る
-* * [ブロック崩しのヒント](https://wdkids.sakura.ne.jp/ex/?p=1284)
+　[ブロック崩しのヒント](https://wdkids.sakura.ne.jp/ex/?p=1284)
